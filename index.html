@@ -17,7 +17,7 @@
         <nav aria-label="Na tej stronie">
           <a href="#etapy">Etapy badań</a>
           <a href="#teraz">Nad czym pracujemy</a>
-          <a href="#wpis-2026-12-04" aria-label="Komentarz z 4 grudnia 2026">4 grudnia</a>
+          <a href="#wpis-2026-12-04" aria-label="Komentarz z 4 grudnia 2026">Komentarz</a>
         </nav>
       </div>
     </header>
@@ -26,10 +26,10 @@
         <header class="hero">
           <div class="wrap hero-inner">
             <div>
-              <p class="byline">Niirmata <span aria-hidden="true">/</span> <time datetime="2026-11-25">25 listopada 2026</time></p>
+              <p class="byline">Niirmata <span aria-hidden="true">/</span> Aktualizacja <time datetime="2026-12-04">4 grudnia 2026</time></p>
               <h1>FT1536-96 <span>w QROM</span></h1>
               <p class="lead">Jak ograniczyć szansę podrobienia podpisu, gdy przeciwnik może odpytywać funkcję skrótu w superpozycji? To pytanie badamy dla podpisu kratowego FT1536-96 w kwantowym modelu wyroczni losowej (QROM).</p>
-              <a class="jump" href="#etapy">Prześledź etapy badań <span aria-hidden="true">↓</span></a>
+              <a class="jump" href="#od-25-listopada">Wyniki od 25 listopada <span aria-hidden="true">↓</span></a>
             </div>
             <img class="emblem" src="./assets/free-ft-emblem.png" width="1254" height="1254" alt="">
           </div>
@@ -37,7 +37,7 @@
         <section class="wrap chapter" id="etapy" aria-labelledby="etapy-tytul">
           <div class="chapter-head">
             <h2 id="etapy-tytul">Etapy badań</h2>
-            <span class="period">Listopad 2026</span>
+            <span class="period">Listopad – grudzień 2026</span>
           </div>
           <ol class="timeline">
             <li>
@@ -89,6 +89,55 @@
                 <p>Po rozpoczęciu losowania program aktualizuje punkt, wokół którego dobiera kolejne współrzędne podpisu. Najnowsze wyprowadzenie ogranicza łączny wpływ tych aktualizacji. Wynik autora czeka na niezależny przegląd.</p>
               </div>
             </li>
+            <li id="od-25-listopada">
+              <time datetime="2026-11-25">25 listopada</time>
+              <div>
+                <h3>Przegląd potwierdził granicę przesunięć centrów</h3>
+                <p>Jeszcze tego samego dnia niezależny przegląd potwierdził, że na badanych ścieżkach górna granica sumy kwadratów względnych przesunięć spadła o ponad połowę. Sprawdziliśmy też wpływ błędu w obliczaniu odległości. Łączne oszacowanie nadal przekraczało próg potrzebny do porównania rozkładów podpisu.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-11-26">26 listopada</time>
+              <div>
+                <h3>Uzupełniliśmy rachunek o pominięte zaokrąglenia</h3>
+                <p>Przegląd wykazał, że obliczenia programu dopuszczają wartości pominięte w pierwszym oszacowaniu. Po ich uwzględnieniu udało się ograniczyć błąd dla jednej z grup przypadków o najwyższym dotąd koszcie. Poprawiony wynik dla tej grupy przeszedł niezależny przegląd.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-11-29">29 listopada</time>
+              <div>
+                <h3>Wykluczyliśmy całą grupę skrajnych przypadków</h3>
+                <p>Sprawdziliśmy, jak blisko jednego ze skrajnych układów może znaleźć się klucz wydany przez program. Niezależny przegląd potwierdził, że przy założeniach modelu całe otoczenie tego układu leży poza zasięgiem badanych kluczy. Inne przypadki nadal wyznaczały tę samą górną granicę błędu.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-12-01">1 grudnia</time>
+              <div>
+                <h3>Zmienił się przypadek wyznaczający górną granicę błędu</h3>
+                <p>Dla jednej z klas sprawdziliśmy wszystkie 52 pozycje w tabeli oszacowań. Niezależny przegląd potwierdził ich wykluczenie przy przyjętych założeniach. Po tej zmianie górną granicę wyznaczała inna klasa, dla której wcześniejsze oszacowanie było nieco niższe.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-12-03">3 grudnia</time>
+              <div>
+                <h3>Ustaliliśmy, czego brakuje do wykluczenia dwóch kolejnych przypadków</h3>
+                <p>W obliczeniach autora oba skrajne układy spełniają ograniczenia w każdym badanym kierunku z osobna. Rzeczywisty klucz musi jednak mieć te same współczynniki we wszystkich kierunkach. Pozostaje ustalić, czy którykolwiek z tych układów może powstać z jednego klucza.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-12-04">4 grudnia</time>
+              <div>
+                <h3>Porównaliśmy z modelem 24 podpisy wydane przez program</h3>
+                <p>Implementacja w C wygenerowała trzy klucze testowe i każdym podpisała kolejno osiem wiadomości. Weryfikator przyjął wszystkie 24 podpisy. Dla każdego z nich obliczyliśmy, jaką wagę tym samym bajtom przypisują model programu i rozkład odniesienia. Na objętych ścieżkach, przy idealnej prywatnej losowości, stosunek wag był bliski jedności we wszystkich 24 przypadkach. Ten rachunek czeka na niezależny przegląd.</p>
+              </div>
+            </li>
+            <li>
+              <time datetime="2026-12-04">4 grudnia</time>
+              <div>
+                <h3>Ograniczyliśmy łączną szansę jednej grupy rzadkich wyników losowania</h3>
+                <p>Różne wewnętrzne wyniki losowania mogą dać identyczny podpis. W modelu z idealną prywatną losowością oszacowaliśmy, że łączna szansa wystąpienia jednej rzadkiej grupy takich wyników jest mniejsza niż 2<sup>−312</sup> w całej serii do 1&nbsp;048&nbsp;576 żądań pod jednym kluczem. Granica dotyczy historii objętych założeniami, także gdy kolejną wiadomość wybiera się po obejrzeniu wcześniejszych odpowiedzi. Wynik autora czeka na przegląd.</p>
+              </div>
+            </li>
           </ol>
         </section>
         <section class="current" id="teraz" aria-labelledby="teraz-tytul">
@@ -96,12 +145,12 @@
             <h2 id="teraz-tytul">Nad czym pracujemy</h2>
             <div class="questions">
               <div>
-                <h3>Od obliczeń programu do rozkładu podpisów</h3>
-                <p>Badamy, jak dokładność pomiaru odległości i położenie centrów losowania wpływają razem na prawdopodobieństwo wydania każdego podpisu. Potrzebujemy granicy, która wystarczy dla całej serii odpowiedzi pod jednym kluczem.</p>
+                <h3>Jak często występują pozostałe wyniki?</h3>
+                <p>Dla części rzadkich przebiegów mamy już oszacowanie na całą serię żądań. Potrzebujemy jeszcze granicy dla pozostałych sposobów uzyskania tego samego podpisu oraz dla historii i kluczy, których dotychczasowy rachunek nie obejmuje.</p>
               </div>
               <div>
-                <h3>Od losowego klucza do każdego klucza</h3>
-                <p>Wynik uśredniony po kluczach może ukrywać rzadkie przypadki. Dla gwarancji obejmującej każdy wydany klucz potrzebujemy również oszacowania trudności QISIS dla tych przypadków. Pełna granica dla wykonywanego programu pozostaje otwarta.</p>
+                <h3>Jak przenieść granicę na rzeczywisty program?</h3>
+                <p>Trzeba oszacować wpływ zastąpienia idealnej prywatnej losowości generatorem używanym przez program. Trzeba też uzasadnić trudność QISIS dla kluczy wydawanych przez generator, w tym dla rzadkich kluczy, jeśli gwarancja ma obejmować każdy z nich. Pełna granica szansy podrobienia podpisu pozostaje otwarta.</p>
               </div>
             </div>
           </div>
